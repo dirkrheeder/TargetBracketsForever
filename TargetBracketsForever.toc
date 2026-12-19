@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Target Brackets Forever
+## Notes: Static inward arrows around the current hostile target's nameplate.
+## Version: 0.4.4
+## SavedVariables: TargetBracketsForeverDB
+TargetBracketsForever.lua
